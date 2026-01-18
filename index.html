@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="https://api.iconify.design/lucide:wine.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+    <title>千杯不醉</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              'paper': '#FFFBE8', // 暖米色背景
+              'ink': '#2D2D2D',   // 墨黑文字/边框
+              'game-red': '#FF6B6B',
+              'game-yellow': '#FFD93D',
+              'game-blue': '#4D96FF',
+              'game-green': '#6BCB77',
+            },
+            boxShadow: {
+              'retro': '4px 4px 0px 0px #2D2D2D',
+              'retro-sm': '2px 2px 0px 0px #2D2D2D',
+              'retro-hover': '2px 2px 0px 0px #2D2D2D',
+            },
+            fontFamily: {
+              sans: ['"Ma Shan Zheng"', '"ZCOOL KuaiLe"', 'PingFang SC', 'cursive', 'sans-serif'],
+            },
+            animation: {
+              'bounce-slow': 'bounce 3s infinite',
+              'wiggle': 'wiggle 1s ease-in-out infinite',
+            },
+            keyframes: {
+              wiggle: {
+                '0%, 100%': { transform: 'rotate(-3deg)' },
+                '50%': { transform: 'rotate(3deg)' },
+              }
+            }
+          },
+        },
+      }
+    </script>
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Ma+Shan+Zheng&family=ZCOOL+KuaiLe&display=swap');
+
+      body {
+        background-color: #FFFBE8;
+        background-image: radial-gradient(#E5E5E5 1px, transparent 1px);
+        background-size: 20px 20px;
+        color: #2D2D2D;
+        overscroll-behavior-y: none;
+      }
+      /* Hide scrollbar for clean UI */
+      .no-scrollbar::-webkit-scrollbar {
+        display: none;
+      }
+      .no-scrollbar {
+        -ms-overflow-style: none;
+        scrollbar-width: none;
+      }
+      
+      /* Custom Font Fallback */
+      .font-game {
+        font-family: 'ZCOOL KuaiLe', 'Ma Shan Zheng', cursive, sans-serif;
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "react/": "https://esm.sh/react@^19.2.3/",
+    "react": "https://esm.sh/react@^19.2.3",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.3/",
+    "@google/genai": "https://esm.sh/@google/genai@^1.34.0"
+  }
+}
+</script>
+</head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>
